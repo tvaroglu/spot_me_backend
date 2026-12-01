@@ -24,49 +24,49 @@ http_interactions:
       - keep-alive
       Content-Type:
       - application/json
+      X-Ctx-Guv:
+      - p|awGBNkM_j8pKscZth2VNGA|0eb7f2ed-fe54-4232-9714-833b0e79108b
+      Access-Control-Allow-Origin:
+      - "*"
+      Access-Control-Max-Age:
+      - '1728000'
+      Ratelimit-Dailylimit:
+      - '5000'
+      X-Routing-Service:
+      - routing-main--uswest2-7cbd59bc8d-cn6qs; site=public_api_v3
+      Ratelimit-Remaining:
+      - '4959'
       Set-Cookie:
       - pid=; Domain=.yelp.com; Max-Age=0; Path=/; expires=Wed, 31-Dec-97 23:59:59
         GMT
-      Access-Control-Max-Age:
-      - '1728000'
-      Access-Control-Allow-Methods:
-      - POST,OPTIONS,GET,DELETE,PUT,PATCH
+      Ratelimit-Resettime:
+      - '2026-12-02T00:00:00+00:00'
       Access-Control-Allow-Headers:
       - Origin, Content-Type, Accept, Authorization
       X-Zipkin-Id:
-      - 151731033ae15b03556ce00802535a66
-      X-Routing-Service:
-      - routing-main--useast1-d6b549d6-4tlgm; site=public_api_v3
-      Access-Control-Allow-Origin:
-      - "*"
-      X-Ctx-Guv:
-      - p|awGBNkM_j8pKscZth2VNGA|68860389-2a5d-4127-a869-90287e0182df
-      Ratelimit-Dailylimit:
-      - '5000'
-      Ratelimit-Remaining:
-      - '4906'
+      - f3e3133a63ea56e3912224315d4a3236
       Server:
       - envoy
-      Ratelimit-Resettime:
-      - '2025-12-07T00:00:00+00:00'
       Access-Control-Allow-Credentials:
       - 'true'
+      Access-Control-Allow-Methods:
+      - POST,OPTIONS,GET,DELETE,PUT,PATCH
       X-Mode:
       - ro
       X-Proxied:
-      - 10-65-128-57-useast1bprod
+      - 10-69-162-230-uswest2bprod
       X-Extlb:
-      - 10-65-128-57-useast1bprod
+      - 10-69-162-230-uswest2bprod
       Cache-Control:
       - max-age=0, no-store, private, no-transform
       Accept-Ranges:
       - bytes
       Date:
-      - Sat, 06 Dec 2025 00:01:27 GMT
+      - Tue, 01 Dec 2026 18:17:12 GMT
       Via:
       - 1.1 varnish
       X-Served-By:
-      - cache-iad-kcgs7200037-IAD
+      - cache-sjc10035-SJC
       X-Cache:
       - MISS
       X-Cache-Hits:
@@ -97,5 +97,5 @@ http_interactions:
         "0800", "end": "1600", "day": 5}, {"is_overnight": false, "start": "0900",
         "end": "1500", "day": 6}], "hours_type": "REGULAR", "is_open_now": true}],
         "transactions": []}'
-  recorded_at: Sat, 06 Dec 2025 00:01:27 GMT
+  recorded_at: Tue, 01 Dec 2026 18:17:12 GMT
 recorded_with: VCR 6.3.1
