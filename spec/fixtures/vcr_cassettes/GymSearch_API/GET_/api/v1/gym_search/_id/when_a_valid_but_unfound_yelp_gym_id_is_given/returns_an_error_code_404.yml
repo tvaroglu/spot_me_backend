@@ -26,36 +26,36 @@ http_interactions:
       - '102'
       Content-Type:
       - application/json
-      Access-Control-Allow-Credentials:
-      - 'true'
-      Access-Control-Allow-Methods:
-      - POST,OPTIONS,GET,DELETE,PUT,PATCH
-      Access-Control-Allow-Headers:
-      - Origin, Content-Type, Accept, Authorization
       Server:
       - envoy
       Access-Control-Max-Age:
       - '1728000'
-      X-Routing-Service:
-      - routing-main--useast1-d6b549d6-7kwzv; site=public_api_v3
       X-Zipkin-Id:
-      - f99cba3ccf5e8961961eb77ae49bd134
+      - 2f1f49a169203d29bc79bef4f4362651
+      Access-Control-Allow-Credentials:
+      - 'true'
+      X-Routing-Service:
+      - routing-main--uswest2-7cbd59bc8d-29mfw; site=public_api_v3
       Access-Control-Allow-Origin:
       - "*"
+      Access-Control-Allow-Methods:
+      - POST,OPTIONS,GET,DELETE,PUT,PATCH
+      Access-Control-Allow-Headers:
+      - Origin, Content-Type, Accept, Authorization
       X-Mode:
       - ro
       X-Proxied:
-      - 10-65-128-57-useast1bprod
+      - 10-69-79-32-uswest2aprod
       X-Extlb:
-      - 10-65-128-57-useast1bprod
+      - 10-69-79-32-uswest2aprod
       Accept-Ranges:
       - bytes
       Date:
-      - Sat, 06 Dec 2025 00:01:05 GMT
+      - Tue, 01 Dec 2026 18:16:51 GMT
       Via:
       - 1.1 varnish
       X-Served-By:
-      - cache-iad-kcgs7200104-IAD
+      - cache-sjc1000108-SJC
       X-Cache:
       - MISS
       X-Cache-Hits:
@@ -66,5 +66,5 @@ http_interactions:
       encoding: UTF-8
       string: '{"error": {"code": "BUSINESS_NOT_FOUND", "description": "The requested
         business could not be found."}}'
-  recorded_at: Sat, 06 Dec 2025 00:01:05 GMT
+  recorded_at: Tue, 01 Dec 2026 18:16:51 GMT
 recorded_with: VCR 6.3.1

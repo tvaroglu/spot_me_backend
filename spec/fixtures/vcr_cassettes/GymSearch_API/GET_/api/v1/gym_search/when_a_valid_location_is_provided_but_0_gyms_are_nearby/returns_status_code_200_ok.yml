@@ -27,46 +27,46 @@ http_interactions:
       Ratelimit-Dailylimit:
       - '5000'
       Ratelimit-Remaining:
-      - '4942'
-      X-Zipkin-Id:
-      - 2d785c48d795b7942c69632a3b812d88
+      - '4991'
       Ratelimit-Resettime:
-      - '2025-12-07T00:00:00+00:00'
+      - '2026-12-02T00:00:00+00:00'
       Access-Control-Allow-Origin:
       - "*"
-      X-Routing-Service:
-      - routing-main--uswest2-6956899454-fznm6; site=public_api_v3
+      Access-Control-Allow-Methods:
+      - POST,OPTIONS,GET,DELETE,PUT,PATCH
+      Server:
+      - envoy
+      X-Ctx-Guv:
+      - p|awGBNkM_j8pKscZth2VNGA|7f2e31d4-4e5b-49d6-a44e-12f82ae4e203
       Access-Control-Allow-Credentials:
       - 'true'
       Access-Control-Max-Age:
       - '1728000'
+      X-Zipkin-Id:
+      - 529efd1a862bfae02c20c6d43993c6cf
+      X-Routing-Service:
+      - routing-main--uswest2-7cbd59bc8d-hmmhl; site=public_api_v3
+      Access-Control-Allow-Headers:
+      - Origin, Content-Type, Accept, Authorization
       Set-Cookie:
       - pid=; Domain=.yelp.com; Max-Age=0; Path=/; expires=Wed, 31-Dec-97 23:59:59
         GMT
-      Server:
-      - envoy
-      Access-Control-Allow-Headers:
-      - Origin, Content-Type, Accept, Authorization
-      X-Ctx-Guv:
-      - p|awGBNkM_j8pKscZth2VNGA|641d48d1-d137-40ec-9549-b43eed185549
-      Access-Control-Allow-Methods:
-      - POST,OPTIONS,GET,DELETE,PUT,PATCH
       X-Mode:
       - ro
       X-Proxied:
-      - 10-65-86-223-useast1aprod
+      - 10-69-167-109-uswest2bprod
       X-Extlb:
-      - 10-65-86-223-useast1aprod
+      - 10-69-167-109-uswest2bprod
       Cache-Control:
       - max-age=0, no-store, private, no-transform
       Accept-Ranges:
       - bytes
       Date:
-      - Sat, 06 Dec 2025 00:01:04 GMT
+      - Tue, 01 Dec 2026 18:16:50 GMT
       Via:
       - 1.1 varnish
       X-Served-By:
-      - cache-iad-kcgs7200178-IAD
+      - cache-sjc10062-SJC
       X-Cache:
       - MISS
       X-Cache-Hits:
@@ -81,5 +81,5 @@ http_interactions:
       encoding: ASCII-8BIT
       string: '{"businesses": [], "total": 0, "region": {"center": {"longitude": -156.76116943359375,
         "latitude": 71.28570519281563}}}'
-  recorded_at: Sat, 06 Dec 2025 00:01:04 GMT
+  recorded_at: Tue, 01 Dec 2026 18:16:50 GMT
 recorded_with: VCR 6.3.1
